@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhotoClear — Privacy Policy / 隐私政策</title>
+  <style>
+    :root { --bg: #f7f8fa; --card: #ffffff; --text: #111827; --sub: #4b5563; --accent: #2563eb; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0b0f17; --card: #151b26; --text: #f3f4f6; --sub: #9ca3af; --accent: #60a5fa; }
+    }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .wrap { max-width: 740px; margin: 40px auto; padding: 0 20px; }
+    .card { background: var(--card); border-radius: 20px; padding: 32px; box-shadow: 0 8px 30px rgba(0,0,0,0.06); }
+    .topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+    .langs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .langs button { border: none; padding: 6px 14px; border-radius: 999px; cursor: pointer; background: rgba(37,99,235,0.12); color: var(--accent); font-weight: 600; }
+    .langs button.active { background: var(--accent); color: #fff; }
+    .nav-link { font-size: 13px; color: var(--accent); text-decoration: none; font-weight: 600; }
+    h1 { margin-top: 0; font-size: 28px; }
+    h2 { font-size: 18px; margin-top: 24px; }
+    p, li { color: var(--sub); }
+    a { color: var(--accent); }
+    .badge { display: inline-block; background: rgba(16,185,129,0.15); color: #10b981; padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="topbar">
+        <div class="langs">
+          <button onclick="setLang('en')" id="btn-en">English</button>
+          <button onclick="setLang('zh-Hans')" id="btn-zh-Hans">简体中文</button>
+          <button onclick="setLang('zh-Hant')" id="btn-zh-Hant">繁體中文</button>
+          <button onclick="setLang('ja')" id="btn-ja">日本語</button>
+        </div>
+        <a class="nav-link" href="./support.html">Support &amp; FAQ →</a>
+      </div>
+      <div id="content"></div>
+    </div>
+  </div>
+  <script>
+    const copy = {
+      "en": `
+        <span class="badge">100% On-Device · Zero Data Collected</span>
+        <h1>PhotoClear Privacy Policy</h1>
+        <p>Last updated: December 2026</p>
+        <h2>1. Zero Photo Uploads</h2>
+        <p>PhotoClear processes your photos and videos <strong>100% locally on your iPhone</strong>. Your media, metadata, and scan results never leave your device and are never uploaded to any server. PhotoClear works completely offline, including in Airplane Mode.</p>
+        <h2>2. No Tracking &amp; No Ads</h2>
+        <p>PhotoClear contains zero third-party advertising networks and zero analytics trackers. We do not collect personal information, device identifiers, or usage telemetry.</p>
+        <h2>3. Local Encrypted Private Vault &amp; Face ID</h2>
+        <p>Items you move into the Private Vault are encrypted locally on your device using AES-256-GCM with a key stored solely in your device's iOS Keychain (excluded from iCloud/iTunes backups). Face ID / Touch ID authentication is performed strictly by Apple's system LocalAuthentication framework; PhotoClear never accesses or stores your biometric data.</p>
+        <h2>4. System Permissions</h2>
+        <ul>
+          <li><strong>Photos Access:</strong> Used strictly on-device to find similar photos/videos, blurry clutter, and save converted/compressed media back to your library.</li>
+          <li><strong>Face ID (Optional):</strong> Used only to unlock your local Private Vault.</li>
+          <li><strong>Notifications (Optional):</strong> Used only to send local progress alerts when video compression continues in the background.</li>
+        </ul>
+        <h2>5. In-App Purchases</h2>
+        <p>All subscriptions and lifetime purchases are processed securely by Apple via StoreKit. We never receive your payment card or Apple ID billing details.</p>
+        <h2>6. Contact &amp; Support</h2>
+        <p>Questions or privacy inquiries? Visit our <a href="./support.html">Support Page</a> or open a feedback ticket at <a href="https://github.com/zhuxiangyi/photoclear-site/issues">GitHub Support</a>.</p>
+      `,
+      "zh-Hans": `
+        <span class="badge">100% 手机本地运行 · 零数据收集</span>
+        <h1>PhotoClear 隐私政策</h1>
+        <p>更新日期：2026 年 12 月</p>
+        <h2>1. 照片与视频绝不上传</h2>
+        <p>PhotoClear 对您相册中的所有照片和视频均在<strong>您的 iPhone 本地完成扫描与处理</strong>，绝不上传至任何服务器，开启飞行模式也可完整使用。</p>
+        <h2>2. 无广告、不追踪</h2>
+        <p>本应用不包含任何第三方广告组件和行为统计追踪 SDK，不会收集您的个人身份信息、设备标识符或相册内容。</p>
+        <h2>3. 本地加密私密相册与面容 ID</h2>
+        <p>您移入「私密相册」的照片与视频均使用 AES-256-GCM 在本机独立加密存储，主密钥仅保存在您设备的 iOS 钥匙串（Keychain）中，且加密文件默认不随 iCloud/iTunes 备份。面容 ID / 触控 ID 验证完全由苹果系统安全框架完成，本应用无法获取也不会存储任何生物识别数据。</p>
+        <h2>4. 系统权限说明</h2>
+        <ul>
+          <li><strong>照片权限：</strong>仅用于在本地查找相似照片/视频、模糊废片，以及将您确认转换或压缩后的照片/视频保存回系统相册。</li>
+          <li><strong>面容 ID（可选）：</strong>仅用于解锁您手机本地的私密相册。</li>
+          <li><strong>本地通知（可选）：</strong>仅在大视频压缩期间切出后台时向您发送本机进度提醒。</li>
+        </ul>
+        <h2>5. 内购与订阅</h2>
+        <p>所有订阅及终身买断支付均通过 Apple App Store 安全处理，我们无法获取您的银行卡或支付账号信息。</p>
+        <h2>6. 联系与反馈</h2>
+        <p>如有任何疑问，请访问 <a href="./support.html">帮助与支持页</a> 或通过 <a href="https://github.com/zhuxiangyi/photoclear-site/issues">在线反馈中心</a> 联系我们。</p>
+      `,
+      "zh-Hant": `
+        <span class="badge">100% 手機本機執行 · 零資料收集</span>
+        <h1>PhotoClear 隱私權政策</h1>
+        <p>更新日期：2026 年 12 月</p>
+        <h2>1. 照片與影片絕不上傳</h2>
+        <p>PhotoClear 對您相簿中的所有照片與影片均在<strong>您的 iPhone 本機完成掃描與處理</strong>，絕不上傳至任何伺服器，飛航模式下亦可完整使用。</p>
+        <h2>2. 無廣告、不追蹤</h2>
+        <p>本應用不包含任何第三方廣告與行為追蹤元件，不收集任何個人資料、裝置識別碼或相簿內容。</p>
+        <h2>3. 本機加密私密相簿與 Face ID</h2>
+        <p>移入私密相簿的項目皆於本機以 AES-256-GCM 獨立加密儲存，金鑰僅保存於本機 iOS 鑰匙圈，且不隨 iCloud 備份。Face ID / Touch ID 驗證完全由 Apple 系統執行，本應用不存取任何生物辨識資料。</p>
+        <h2>4. 內購與訂閱</h2>
+        <p>所有訂閱及買斷付款均透過 Apple App Store 安全處理，我們不會取得您的付款資訊。</p>
+        <h2>5. 聯絡我們</h2>
+        <p>如有疑問，請前往 <a href="./support.html">支援與常見問題</a> 或於 <a href="https://github.com/zhuxiangyi/photoclear-site/issues">意見回饋中心</a> 留言。</p>
+      `,
+      "ja": `
+        <span class="badge">100% 端末内処理・データ収集ゼロ</span>
+        <h1>PhotoClear プライバシーポリシー</h1>
+        <p>最終更新日：2026年12月</p>
+        <h2>1. 写真・動画の外部送信は一切ありません</h2>
+        <p>PhotoClear のすべての解析・整理・圧縮処理は<strong>お客様の iPhone 端末内のみ</strong>で完結し、写真や動画がサーバーへ送信されることはありません。</p>
+        <h2>2. 広告・トラッキングなし</h2>
+        <p>サードパーティ製広告およびトラッキングは一切含まれておらず、個人情報を収集しません。</p>
+        <h2>3. 暗号化プライベート保管庫と Face ID</h2>
+        <p>プライベート保管庫に保存した項目は端末内で AES-256-GCM により暗号化され、暗号鍵は端末の iOS キーチェーンのみに保管されます（iCloud バックアップ対象外）。Face ID / Touch ID 認証は Apple のシステムフレームワークのみで処理され、本アプリが生体情報にアクセスすることはありません。</p>
+        <h2>4. アプリ内課金</h2>
+        <p>すべてのサブスクリプションおよび買い切り購入は Apple App Store により安全に処理されます。</p>
+        <h2>5. お問い合わせ</h2>
+        <p>ご質問は <a href="./support.html">サポートページ</a> または <a href="https://github.com/zhuxiangyi/photoclear-site/issues">フィードバック窓口</a> よりご連絡ください。</p>
+      `
+    };
+    function setLang(l) {
+      document.getElementById("content").innerHTML = copy[l] || copy.en;
+      document.querySelectorAll(".langs button").forEach(b => b.classList.remove("active"));
+      const btn = document.getElementById("btn-" + l);
+      if (btn) btn.classList.add("active");
+    }
+    const nav = (navigator.language || "en").toLowerCase();
+    if (nav.startsWith("zh-tw") || nav.startsWith("zh-hk") || nav.includes("hant")) setLang("zh-Hant");
+    else if (nav.startsWith("zh")) setLang("zh-Hans");
+    else if (nav.startsWith("ja")) setLang("ja");
+    else setLang("en");
+  </script>
+</body>
+</html>
