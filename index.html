@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PhotoClear — Offline iOS Photo Cleaner &amp; Media Slim</title>
+  <title>CleanMint — Storage Cleaner &amp; Offline Photo Slim</title>
   <style>
-    :root { --bg: #f7f8fa; --card: #ffffff; --text: #111827; --sub: #4b5563; --accent: #2563eb; --border: rgba(17,24,39,0.08); }
+    :root { --bg: #f7f8fa; --card: #ffffff; --text: #111827; --sub: #4b5563; --accent: #0f766e; --border: rgba(17,24,39,0.08); }
     @media (prefers-color-scheme: dark) {
-      :root { --bg: #0b0f17; --card: #151b26; --text: #f3f4f6; --sub: #9ca3af; --accent: #60a5fa; --border: rgba(255,255,255,0.08); }
+      :root { --bg: #0b0f17; --card: #151b26; --text: #f3f4f6; --sub: #9ca3af; --accent: #2dd4bf; --border: rgba(255,255,255,0.08); }
     }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
     .wrap { max-width: 740px; margin: 48px auto; padding: 0 20px; }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 24px; padding: 36px; box-shadow: 0 10px 34px rgba(0,0,0,0.06); }
     .langs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 22px; }
-    .langs button { border: none; padding: 6px 14px; border-radius: 999px; cursor: pointer; background: rgba(37,99,235,0.12); color: var(--accent); font-weight: 600; font-size: 13px; }
+    .langs button { border: none; padding: 6px 14px; border-radius: 999px; cursor: pointer; background: rgba(15,118,110,0.12); color: var(--accent); font-weight: 600; font-size: 13px; }
     .langs button.active { background: var(--accent); color: #fff; }
     .badge { display: inline-block; background: rgba(16,185,129,0.15); color: #10b981; padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; margin-bottom: 14px; }
     h1 { margin: 0 0 10px; font-size: 32px; letter-spacing: -0.02em; }
     p { color: var(--sub); margin: 0 0 18px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 24px 0; }
-    .btn { display: block; text-decoration: none; padding: 16px 18px; border-radius: 16px; border: 1px solid var(--border); background: rgba(37,99,235,0.06); color: var(--text); transition: transform .12s ease; }
+    .btn { display: block; text-decoration: none; padding: 16px 18px; border-radius: 16px; border: 1px solid var(--border); background: rgba(15,118,110,0.06); color: var(--text); transition: transform .12s ease; }
     .btn:hover { transform: translateY(-1px); }
     .btn strong { display: block; color: var(--accent); font-size: 16px; margin-bottom: 4px; }
     .btn span { font-size: 13px; color: var(--sub); }
@@ -42,8 +42,8 @@
     const copy = {
       "en": `
         <span class="badge">100% On-Device · No Ads · No Weekly Traps</span>
-        <h1>PhotoClear</h1>
-        <p>Smart offline photo cleaner, monthly swipe organizer, lossless Live Photo &amp; HEVC video slimmer, and Face ID encrypted local vault for iOS 18+.</p>
+        <h1>CleanMint</h1>
+        <p>Smart offline storage cleaner, monthly swipe organizer, lossless Live Photo &amp; HEVC video slimmer, and Face ID encrypted local vault for iOS 18+.</p>
         <div class="grid">
           <a class="btn" href="./privacy.html">
             <strong>Privacy Policy →</strong>
@@ -58,7 +58,7 @@
       `,
       "zh-Hans": `
         <span class="badge">100% 手机本地运行 · 零广告 · 拒绝周订阅套路</span>
-        <h1>PhotoClear</h1>
+        <h1>CleanMint</h1>
         <p>专为 iOS 18+ 打造的纯本地智能相册清理、按月手势整理、实况/视频无痛瘦身与 Face ID 本地加密私密相册。</p>
         <div class="grid">
           <a class="btn" href="./privacy.html">
@@ -74,7 +74,7 @@
       `,
       "zh-Hant": `
         <span class="badge">100% 手機本機執行 · 無廣告 · 拒絕週訂閱陷阱</span>
-        <h1>PhotoClear</h1>
+        <h1>CleanMint</h1>
         <p>專為 iOS 18+ 打造的純本機智慧相簿清理、按月手勢整理、原況照片/影片無痛瘦身與 Face ID 本地加密私密相簿。</p>
         <div class="grid">
           <a class="btn" href="./privacy.html">
@@ -90,7 +90,7 @@
       `,
       "ja": `
         <span class="badge">100% 端末内処理・広告ゼロ・高額な週額課金なし</span>
-        <h1>PhotoClear</h1>
+        <h1>CleanMint</h1>
         <p>iOS 18+ 向け完全オフライン写真整理、月別スワイプ整理、Live Photos/動画の容量削減、Face ID 暗号化プライベート保管庫。</p>
         <div class="grid">
           <a class="btn" href="./privacy.html">
